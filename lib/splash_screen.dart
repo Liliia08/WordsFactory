@@ -36,13 +36,13 @@ class _SplashScreenState extends State<SplashScreen> {
               Image.asset('assets/images/img.png',width:375,height: 264,),
               const SizedBox(height: 20),
               Text(
-                'WordFactory',
+                'WordsFactory',
                 textAlign: TextAlign.center,
                 style:
                 const TextStyle(
                   fontSize: 40,
                   fontFamily: 'Rubik',
-                  color: Colors.black87,
+                  color: Colors.black,
                     fontWeight: FontWeight.w700
                 ),
               ),
